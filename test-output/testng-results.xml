@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-01T22:09:34 IST" name="FormBot Automation Suite" finished-at="2026-05-01T22:10:24 IST" duration-ms="49947">
+    <groups>
+    </groups>
+    <test started-at="2026-05-01T22:09:34 IST" name="Text Box Tests" finished-at="2026-05-01T22:09:42 IST" duration-ms="7990">
+      <class name="tests.TextBoxTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TextBoxTest@459e9125]" started-at="2026-05-01T22:09:34 IST" name="setUp" finished-at="2026-05-01T22:09:39 IST" duration-ms="5184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testFillTextBox()[pri:1, instance:tests.TextBoxTest@459e9125]" started-at="2026-05-01T22:09:39 IST" name="testFillTextBox" finished-at="2026-05-01T22:09:41 IST" duration-ms="2326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFillTextBox -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.TextBoxTest@459e9125]" started-at="2026-05-01T22:09:41 IST" name="tearDown" finished-at="2026-05-01T22:09:42 IST" duration-ms="405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TextBoxTest -->
+    </test> <!-- Text Box Tests -->
+    <test started-at="2026-05-01T22:09:42 IST" name="Radio Button Tests" finished-at="2026-05-01T22:09:56 IST" duration-ms="14238">
+      <class name="tests.RadioButtonTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.RadioButtonTest@3cd3e762]" started-at="2026-05-01T22:09:42 IST" name="setUp" finished-at="2026-05-01T22:09:50 IST" duration-ms="7909" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testYesRadioButton()[pri:1, instance:tests.RadioButtonTest@3cd3e762]" started-at="2026-05-01T22:09:50 IST" name="testYesRadioButton" finished-at="2026-05-01T22:09:51 IST" duration-ms="977" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testYesRadioButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RadioButtonTest@3cd3e762]" started-at="2026-05-01T22:09:51 IST" name="tearDown" finished-at="2026-05-01T22:09:51 IST" duration-ms="376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.RadioButtonTest@3cd3e762]" started-at="2026-05-01T22:09:51 IST" name="setUp" finished-at="2026-05-01T22:09:55 IST" duration-ms="3682" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testImpressiveRadioButton()[pri:2, instance:tests.RadioButtonTest@3cd3e762]" started-at="2026-05-01T22:09:55 IST" name="testImpressiveRadioButton" finished-at="2026-05-01T22:09:56 IST" duration-ms="912" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testImpressiveRadioButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RadioButtonTest@3cd3e762]" started-at="2026-05-01T22:09:56 IST" name="tearDown" finished-at="2026-05-01T22:09:56 IST" duration-ms="367" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.RadioButtonTest -->
+    </test> <!-- Radio Button Tests -->
+    <test started-at="2026-05-01T22:09:56 IST" name="Alerts Tests" finished-at="2026-05-01T22:10:12 IST" duration-ms="15440">
+      <class name="tests.AlertsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsTest@7c6908d7]" started-at="2026-05-01T22:09:56 IST" name="setUp" finished-at="2026-05-01T22:10:00 IST" duration-ms="3678" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSimpleAlert()[pri:1, instance:tests.AlertsTest@7c6908d7]" started-at="2026-05-01T22:10:00 IST" name="testSimpleAlert" finished-at="2026-05-01T22:10:01 IST" duration-ms="945" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSimpleAlert -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AlertsTest@7c6908d7]" started-at="2026-05-01T22:10:01 IST" name="tearDown" finished-at="2026-05-01T22:10:01 IST" duration-ms="360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsTest@7c6908d7]" started-at="2026-05-01T22:10:01 IST" name="setUp" finished-at="2026-05-01T22:10:05 IST" duration-ms="3802" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testConfirmAlert()[pri:2, instance:tests.AlertsTest@7c6908d7]" started-at="2026-05-01T22:10:05 IST" name="testConfirmAlert" finished-at="2026-05-01T22:10:06 IST" duration-ms="1313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testConfirmAlert -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AlertsTest@7c6908d7]" started-at="2026-05-01T22:10:06 IST" name="tearDown" finished-at="2026-05-01T22:10:07 IST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsTest@7c6908d7]" started-at="2026-05-01T22:10:07 IST" name="setUp" finished-at="2026-05-01T22:10:10 IST" duration-ms="3733" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPromptAlert()[pri:3, instance:tests.AlertsTest@7c6908d7]" started-at="2026-05-01T22:10:10 IST" name="testPromptAlert" finished-at="2026-05-01T22:10:11 IST" duration-ms="917" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPromptAlert -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AlertsTest@7c6908d7]" started-at="2026-05-01T22:10:11 IST" name="tearDown" finished-at="2026-05-01T22:10:12 IST" duration-ms="344" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.AlertsTest -->
+    </test> <!-- Alerts Tests -->
+    <test started-at="2026-05-01T22:10:12 IST" name="File Upload Tests" finished-at="2026-05-01T22:10:24 IST" duration-ms="12223">
+      <class name="tests.FileUploadTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FileUploadTest@bcec361]" started-at="2026-05-01T22:10:12 IST" name="setUp" finished-at="2026-05-01T22:10:23 IST" duration-ms="10941" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testFileUpload()[pri:1, instance:tests.FileUploadTest@bcec361]" started-at="2026-05-01T22:10:23 IST" name="testFileUpload" finished-at="2026-05-01T22:10:23 IST" duration-ms="888" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFileUpload -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FileUploadTest@bcec361]" started-at="2026-05-01T22:10:23 IST" name="tearDown" finished-at="2026-05-01T22:10:24 IST" duration-ms="389" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.FileUploadTest -->
+    </test> <!-- File Upload Tests -->
+  </suite> <!-- FormBot Automation Suite -->
+</testng-results>

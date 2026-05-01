@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="FormBot Automation Suite" verbose="1">
+
+    <test name="Text Box Tests">
+        <classes>
+            <class name="tests.TextBoxTest"/>
+        </classes>
+    </test>
+
+    <test name="Radio Button Tests">
+        <classes>
+            <class name="tests.RadioButtonTest"/>
+        </classes>
+    </test>
+
+    <test name="Alerts Tests">
+        <classes>
+            <class name="tests.AlertsTest"/>
+        </classes>
+    </test>
+
+    <test name="File Upload Tests">
+        <classes>
+            <class name="tests.FileUploadTest"/>
+        </classes>
+    </test>
+
+</suite>
